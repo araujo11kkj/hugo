@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculadora</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="calculator">
+
+    <h1>Calculadora</h1>
+
+    <div class="display">
+      <div id="previous"></div>
+      <div id="current">0</div>
+    </div>
+
+    <div class="buttons">
+
+      <button class="special" onclick="limpar()">C</button>
+      <button class="special" onclick="apagar()">⌫</button>
+      <button class="special" onclick="porcentagem()">%</button>
+      <button class="operator" onclick="operador('/')">÷</button>
+
+      <button onclick="numero('7')">7</button>
+      <button onclick="numero('8')">8</button>
+      <button onclick="numero('9')">9</button>
+      <button class="operator" onclick="operador('*')">×</button>
+
+      <button onclick="numero('4')">4</button>
+      <button onclick="numero('5')">5</button>
+      <button onclick="numero('6')">6</button>
+      <button class="operator" onclick="operador('-')">−</button>
+
+      <button onclick="numero('1')">1</button>
+      <button onclick="numero('2')">2</button>
+      <button onclick="numero('3')">3</button>
+      <button class="operator" onclick="operador('+')">+</button>
+
+      <button class="zero" onclick="numero('0')">0</button>
+      <button onclick="numero('.')">.</button>
+      <button class="equal" onclick="calcular()">=</button>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
